@@ -1,5 +1,5 @@
 Name:           nvtop
-Version:        3.4.0
+Version:        4.0.0
 Release:        1
 Summary:        GPU process monitoring for AMD, Intel and NVIDIA
 Group:          Monitoring
@@ -39,9 +39,10 @@ a htop familiar way.
 
 %files
 %license COPYING
-%doc README.markdown
 %{_bindir}/%{name}
+%{_bindir}/nvtop-aggregate
 %{_datadir}/applications/%{name}.desktop
 %{_mandir}/man1/%{name}.1*
+%{_mandir}/man1/nvtop-aggregate.1.*
 %{_datadir}/icons/hicolor/scalable/apps/nvtop.svg
 %{_datadir}/metainfo/io.github.syllo.nvtop.metainfo.xml
