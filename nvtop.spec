@@ -1,5 +1,5 @@
 Name:           nvtop
-Version:        4.0.0
+Version:        4.1.0
 Release:        1
 Summary:        GPU process monitoring for AMD, Intel and NVIDIA
 Group:          Monitoring
